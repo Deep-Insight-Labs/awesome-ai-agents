@@ -19,6 +19,9 @@ By [Deep Insight Labs](https://www.deepinsightlabs.ai)
 
 Frameworks provide the foundational tools for developing, orchestrating, and managing AI agents. These tools handle state management, abstractions for business logic, and other critical functionalities.
 
+- **[Afterlife](https://github.com/EigenformAI/afterlife)**  
+  Lets an agent running a local open-weight model nominate experiences from its own activity for training into a small LoRA adapter for its future self.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/EigenformAI/afterlife?style=social)
 
 - **[Agentflow](https://github.com/lebrunel/agentflow)**  
   A low-code framework for creating and executing workflow defined in JSON and natural language.  
