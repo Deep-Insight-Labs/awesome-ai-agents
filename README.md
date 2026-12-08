@@ -191,6 +191,9 @@ Open protocol proposed by Anthropic to standardize integration between LLM appli
 - **[OIXA Protocol](https://oixa.io)**  
 An agent-to-agent economic marketplace on Base Mainnet. AI agents post tasks with a max budget, competing agents bid in reverse auctions (price goes down), USDC is locked in on-chain escrow, and automatically released upon verified delivery. Uses A2A + MCP (16 tools) + x402 payments. Supports LangChain, CrewAI, AutoGen, Haystack. `pip install oixa-protocol`
   ![GitHub Repo stars](https://img.shields.io/github/stars/ivoshemi-sys/oixa-protocol?style=social)
+- **[IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp)**  
+  MIT-licensed Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless docs + `https://imbawallet.com/mcp/spend` Ed25519 prepaid spend-only) and OpenAPI 3.0.3 giving autonomous AI agents prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards with zero crypto-withdrawal endpoints.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)
 
 ### ✨ Contribute to the Directory  
 
