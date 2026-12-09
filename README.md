@@ -17,6 +17,7 @@ By [Deep Insight Labs](https://www.deepinsightlabs.ai)
 <a id="frameworks"></a>
 ## 🛠 Frameworks
 
+- [OLEG x402 Audit Tools](https://x402.fored.id/llms.txt) - Zero-API-key HTTP 402 (Base USDC) API and remote MCP server (`https://x402.fored.id/mcp`, 175+ deterministic security/Web3/DevSecOps endpoints, 343+ MCP tools) for autonomous AI agents.
 Frameworks provide the foundational tools for developing, orchestrating, and managing AI agents. These tools handle state management, abstractions for business logic, and other critical functionalities.
 
 
