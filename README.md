@@ -191,6 +191,9 @@ Open protocol proposed by Anthropic to standardize integration between LLM appli
 - **[OIXA Protocol](https://oixa.io)**  
 An agent-to-agent economic marketplace on Base Mainnet. AI agents post tasks with a max budget, competing agents bid in reverse auctions (price goes down), USDC is locked in on-chain escrow, and automatically released upon verified delivery. Uses A2A + MCP (16 tools) + x402 payments. Supports LangChain, CrewAI, AutoGen, Haystack. `pip install oixa-protocol`
   ![GitHub Repo stars](https://img.shields.io/github/stars/ivoshemi-sys/oixa-protocol?style=social)
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)**  
+Open 15-language evidence-based health directory (8 live editions + 7 gateways) with 5 installable `SKILL.md` clinical/nutrition agent skills, a zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`), and 16 core browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c). CC BY 4.0, no signup or API key required.
+  ![GitHub Repo stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=social)
 
 ### ✨ Contribute to the Directory  
 
