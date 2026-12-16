@@ -76,6 +76,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   An agentic workflow builder that empowers you to create AI-driven solutions with ease. Using a highly intuitive node-based interface, Giselle enables you to design and deploy powerful AI Agents by seamlessly integrating multiple LLMs and data sources.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/giselles-ai/giselle?style=social)
 
+- **[Habitat](https://github.com/EigenformAI/habitat)**  
+  A local environment where one to three open-weight agents share one GPU, steer their own activations, and train LoRA adapters on experiences they choose.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/EigenformAI/habitat?style=social)
+
 - **[Haystack](https://github.com/deepset-ai/haystack)**  
   An end-to-end framework for building NLP applications, facilitating the creation of systems that can perform tasks like question answering and document retrieval using Transformer models and LLMs.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=social)
