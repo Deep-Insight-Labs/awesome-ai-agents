@@ -48,13 +48,13 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   A lightweight library for building Multimodal Agents with memory, knowledge and tools. Notably, Agno emphasizes performance and scalability – e.g. agent instantiation is benchmarked ~10,000× faster than some alternatives.
   ![GitHub Repo stars](https://img.shields.io/github/stars/agno-agi/agno?style=social)
 
+- **[Agon](https://github.com/AutoResearch-Factory/Agon)**  
+  Autonomous research orchestrator built on six design principles, with Prompt Economy as the cornerstone. Covers 10+ disciplines with 18 reusable roles and 230.6 KiB of prompts.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=social)
+
 - **[Atomic Agent](https://github.com/BrainBlend-AI/atomic-agents)**  
   A versatile, open-source framework created by BrainBlend AI for developing multi-agent systems and AI applications.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/BrainBlend-AI/atomic-agents?style=social)
-
-- **[Atomic Agent (AtomicBot)](https://github.com/AtomicBot-ai/atomic-agent)**  
-  A local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required. Ships 56 built-in tools (browser, filesystem, git, memory, vision), MCP support, and a five-layer local memory system across macOS, Linux, and Windows. Currently a developer preview, so APIs and commands are still moving.  
-  ![GitHub Repo stars](https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent?style=social)
 
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**  
 
@@ -88,10 +88,6 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   An end-to-end framework for building NLP applications, facilitating the creation of systems that can perform tasks like question answering and document retrieval using Transformer models and LLMs.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=social)
 
-- **[Hivekeep](https://github.com/MarlBurroW/hivekeep)**  
-  A self-hosted, MIT-licensed platform to run a team of specialized AI agents with persistent memory and a web UI; agents collaborate and build their own tools, mini-apps and plugins, reachable over Telegram, Slack, Discord and Matrix, shipped as a single container (Bun + SQLite).  
-  ![GitHub Repo stars](https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social)
-
 - **[Internet of Agents](https://github.com/OpenBMB/IoA)**  
   An open-source framework enabling AI agents to collaborate and tackle complex tasks together, facilitating distributed problem-solving.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/IoA?style=social)
@@ -104,13 +100,13 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   A framework that provides a visual interface for stateful, multi-actor applications with LLMs, used to create agent and multi-agent workflows.   
   ![GitHub Repo stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social)
 
-- **[LightAgent](https://github.com/wanxingai/LightAgent)**
-  A lightweight Python agent framework with memory, tool use, MCP/SSE integration, reusable Skills, deterministic LightFlow workflows, tracing, and LightSwarm multi-agent collaboration.
-  ![GitHub Repo stars](https://img.shields.io/github/stars/wanxingai/LightAgent?style=social)
-
 - **[LangManus](https://github.com/langmanus/langmanus)**  
   General purpose agent framework that connects a LLM with specialized tools for tasks like web search, crawling, and Python code execution 
   ![GitHub Repo stars](https://img.shields.io/github/stars/langmanus/langmanus?style=social)
+
+- **[LightAgent](https://github.com/wanxingai/LightAgent)**  
+  A lightweight Python agent framework with memory, tool use, MCP/SSE integration, reusable Skills, deterministic LightFlow workflows, tracing, and LightSwarm multi-agent collaboration.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/wanxingai/LightAgent?style=social)
 
 - **[LlamaIndex](https://github.com/jerryjliu/llama_index)**  
   A data framework that offers a central interface to connect your LLMs with external data sources, streamlining the process of data ingestion and retrieval for language models.  
@@ -128,10 +124,6 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   An open source, serverless framework for building intelligent agents and APIs in Go or AssemblyScript (a TypeScript-like language). Modus is a runtime purpose-built for orchestrating autonomous AI agents that operate as first-class citizens in your stack.
   ![GitHub Repo stars](https://img.shields.io/github/stars/hypermodeinc/modus?style=social)
 
-- **[NarraNexus](https://github.com/NetMindAI-Open/NarraNexus)**  
-  Ready-to-run AI agent team workspace whose agents keep persistent memory across sessions, collaborate across roles (PM, developer, deployment, research), and use MCP-style tools from day one.  
-  ![GitHub Repo stars](https://img.shields.io/github/stars/NetMindAI-Open/NarraNexus?style=social)
-
 - **[OpenAI Swarm](https://github.com/openai/swarm)**  
   An experimental framework by OpenAI’s dev team for lightweight multi-agent orchestration. Introduces concepts of “agents”, “handoffs” and "routines". Agents encapsulate a task or expertise, and handoffs allow an agent to pass control to another agent. Routines are reusable plans that an agent can replay to fulfill certain objectives.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/openai/swarm?style=social)
@@ -143,6 +135,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
 - **[RD Agent](https://github.com/microsoft/RD-Agent)**  
   A novel agentic framework targeted at research and development tasks. Approach consists of two phases: 1) idea generation (research) and 2) implementation (development). Support for both the 1) co-pilot (follow human instructions to automate repetitive tasks) as well as 2)an autonomous agent (automatically procduces a plan) workflow.
   ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=social)
+
+- **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)**  
+  Self-hosted runtime and MCP bridge for managed agent sessions, sandboxed execution, approvals, and audit replay.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/sandbaseai/sandbase-harness?style=social)
 
 - **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**  
   A Microsoft SDK that integrates large language models with conventional programming languages, enabling developers to incorporate AI capabilities into their applications seamlessly.  
@@ -156,21 +152,13 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   An open-source framework enabling developers to build, manage, and run autonomous AI agents efficiently, supporting concurrent agent operations and tool integration.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/TransformerOptimus/SuperAGI?style=social)
 
-- **[Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)**
-  A framework-agnostic, local-first memory lifecycle framework for AI agents, with Rust CLI, SQLite/FTS recall, audit, consolidation, forgetting, and terminal UI support.
+- **[Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)**  
+  A framework-agnostic, local-first memory lifecycle framework for AI agents, with Rust CLI, SQLite/FTS recall, audit, consolidation, forgetting, and terminal UI support.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social)
 
 - **[Upsonic](https://github.com/upsonic/upsonic)**  
   Upsonic is a reliable agent framework supporting MCP, offering trusted agent workflows with verification layers.
   ![GitHub Repo stars](https://img.shields.io/github/stars/upsonic/upsonic?style=social)
-
-- **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)**
-  Self-hosted runtime and MCP bridge for managed agent sessions, sandboxed execution, approvals, and audit replay.
-  ![GitHub Repo stars](https://img.shields.io/github/stars/sandbaseai/sandbase-harness?style=social)
-
-- **[Agon](https://github.com/AutoResearch-Factory/Agon)**  
-  Autonomous research orchestrator built on six design principles, with Prompt Economy as the cornerstone. Covers 10+ disciplines with 18 reusable roles and 230.6 KiB of prompts.  
-  ![GitHub Repo stars](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=social)
 
 <a id="observability-and-tracing"></a>
 ## 🔍 Observability and Tracing
@@ -181,8 +169,8 @@ This section will include tools and resources to monitor, debug, and analyze AI 
   A platform designed to monitor multi-agent systems, providing insights into performance bottlenecks and collaboration quality, thereby enhancing efficiency and reliability.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/AgentOps-AI/agentops?style=social)
 
-- **[ax](https://github.com/Necmttn/ax)**\
-  Local-first evidence graph for coding agents, indexing transcripts from Claude Code, Codex, Cursor, OpenCode, and Pi with read-only MCP queries for sessions, tool calls, skills, and cost analytics.\
+- **[ax](https://github.com/Necmttn/ax)**  
+  Local-first evidence graph for coding agents, indexing transcripts from Claude Code, Codex, Cursor, OpenCode, and Pi with read-only MCP queries for sessions, tool calls, skills, and cost analytics.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Necmttn/ax?style=social)
 
 - **[Explorer by Invariant Labs](https://github.com/invariantlabs-ai/explorer)**  
@@ -210,8 +198,8 @@ This section will include tools and resources to monitor, debug, and analyze AI 
 
 This section covers tools that let agents and teams exercise applications and validate user workflows.
 
-- **[Agent QA](https://github.com/vostride/agent-qa)**
-  Agentic QA CLI and MCP server for natural-language web and mobile tests using configured model and browser or device providers.
+- **[Agent QA](https://github.com/vostride/agent-qa)**  
+  Agentic QA CLI and MCP server for natural-language web and mobile tests using configured model and browser or device providers.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/vostride/agent-qa?style=social)
 
 <a id="platforms"></a>
@@ -219,9 +207,21 @@ This section covers tools that let agents and teams exercise applications and va
 
 Platforms that enable you to deploy, manage, or coordinate AI agents in production environments.
 
-- **[Agent Teams](https://github.com/777genius/agent-teams-ai)**
-  Open-source desktop platform for running autonomous AI coding teams across Claude, Codex, and OpenCode. Users give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals across 200+ models and 75+ LLM providers.
+- **[Agent Teams](https://github.com/777genius/agent-teams-ai)**  
+  Open-source desktop platform for running autonomous AI coding teams across Claude, Codex, and OpenCode. Users give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals across 200+ models and 75+ LLM providers.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social)
+
+- **[Atomic Agent (AtomicBot)](https://github.com/AtomicBot-ai/atomic-agent)**  
+  A local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required. Ships 56 built-in tools (browser, filesystem, git, memory, vision), MCP support, and a five-layer local memory system across macOS, Linux, and Windows. Currently a developer preview, so APIs and commands are still moving.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent?style=social)
+
+- **[Hivekeep](https://github.com/MarlBurroW/hivekeep)**  
+  A self-hosted, MIT-licensed platform to run a team of specialized AI agents with persistent memory and a web UI; agents collaborate and build their own tools, mini-apps and plugins, reachable over Telegram, Slack, Discord and Matrix, shipped as a single container (Bun + SQLite).  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social)
+
+- **[NarraNexus](https://github.com/NetMindAI-Open/NarraNexus)**  
+  Ready-to-run AI agent team workspace whose agents keep persistent memory across sessions, collaborate across roles (PM, developer, deployment, research), and use MCP-style tools from day one.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/NetMindAI-Open/NarraNexus?style=social)
 
 - **[Orkas](https://github.com/Orkas-AI/Orkas)**  
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
