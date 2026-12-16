@@ -193,6 +193,10 @@ This section will include tools and resources to monitor, debug, and analyze AI 
   Open-source observability, tracing, and evaluation platform for LLM applications and agent workflows.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/comet-ml/opik?style=social)
 
+- **[traceroot](https://github.com/traceroot-ai/traceroot)**  
+  Open-source platform that traces agent runs, checks production traces with LLM-judge detectors, groups repeated failures into signals, and runs offline evals.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
+
 <a id="testing-and-qa"></a>
 ## ✅ Testing and QA
 
