@@ -223,6 +223,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source desktop platform for running autonomous AI coding teams across Claude, Codex, and OpenCode. Users give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals across 200+ models and 75+ LLM providers.
   ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social)
 
+- **[Orkas](https://github.com/Orkas-AI/Orkas)**  
+  Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
+
 <a id="emerging-ideas"></a>
 ## 🌱 Emerging Ideas
 
