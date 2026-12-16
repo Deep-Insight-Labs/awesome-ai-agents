@@ -242,6 +242,9 @@ AGNTCY is an open collective pioneered by Galileo, Langchain, and Cisco to creat
     - **[Agent Connect Protocol](https://github.com/agntcy/acp-spec)**  
       The ACP defines a standard for discovery (thru an ACP server) and communications between agents that is interoperable across frameworks. The protocol provides support for common and popular concepts in agentic frameworks such as state, context and threads. 
       ![GitHub Repo stars](https://img.shields.io/github/stars/agntcy/acp-spec?style=social)
+- **[AI Search Visibility MCP](https://github.com/siopenany/just-mcps/tree/main/packages/ai-search-visibility-mcp)**  
+  Local stdio MCP server that lets agents inspect Google AI Overview and AI Mode answers, plus indexed Google and ChatGPT brand mentions and domain citations, for GEO/AEO research. Data tools are pay-per-call with an OpenAny API key.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/siopenany/just-mcps?style=social)
 - **[Model Context Protocol](https://github.com/modelcontextprotocol/specification)**  
 Open protocol proposed by Anthropic to standardize integration between LLM applications and external data sources and tools. 
   ![GitHub Repo stars](https://img.shields.io/github/stars/modelcontextprotocol/specification?style=social)
