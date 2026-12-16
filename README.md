@@ -52,6 +52,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   Autonomous research orchestrator built on six design principles, with Prompt Economy as the cornerstone. Covers 10+ disciplines with 18 reusable roles and 230.6 KiB of prompts.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=social)
 
+- **[AION](https://github.com/ztxtech/aion)**  
+  Research harness for time-series forecasting experiments: host agents plan experiments, Magpie manages project hooks, and Orca runs workers and independent review gates.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/ztxtech/aion?style=social)
+
 - **[Atomic Agent](https://github.com/BrainBlend-AI/atomic-agents)**  
   A versatile, open-source framework created by BrainBlend AI for developing multi-agent systems and AI applications.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/BrainBlend-AI/atomic-agents?style=social)
