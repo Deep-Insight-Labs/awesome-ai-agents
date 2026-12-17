@@ -136,6 +136,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   A novel agentic framework targeted at research and development tasks. Approach consists of two phases: 1) idea generation (research) and 2) implementation (development). Support for both the 1) co-pilot (follow human instructions to automate repetitive tasks) as well as 2)an autonomous agent (automatically procduces a plan) workflow.
   ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=social)
 
+- **[RocketRide](https://github.com/rocketride-org/rocketride-server)**  
+  Open source AI meta-harness for companies and pro-builders building durable AI agents at production scale. Build, test and run AI agents and MCP tools in production, with any model and no vendor lock-in, from Python, TypeScript, a CLI or an MCP server.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/rocketride-org/rocketride-server?style=social)
+
 - **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)**  
   Self-hosted runtime and MCP bridge for managed agent sessions, sandboxed execution, approvals, and audit replay.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/sandbaseai/sandbase-harness?style=social)
