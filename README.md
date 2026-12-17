@@ -249,6 +249,10 @@ Open protocol proposed by Anthropic to standardize integration between LLM appli
 An agent-to-agent economic marketplace on Base Mainnet. AI agents post tasks with a max budget, competing agents bid in reverse auctions (price goes down), USDC is locked in on-chain escrow, and automatically released upon verified delivery. Uses A2A + MCP (16 tools) + x402 payments. Supports LangChain, CrewAI, AutoGen, Haystack. `pip install oixa-protocol`
   ![GitHub Repo stars](https://img.shields.io/github/stars/ivoshemi-sys/oixa-protocol?style=social)
 
+- **[Unhidea Research & Market Intelligence MCP](https://unhidea.com/en/mcp)**  
+  Strictly read-only remote Streamable HTTP & OAuth 2.0 (`research:read` scope) MCP v2.0 server (`https://mcp.unhidea.com/mcp`) providing 11 tools and 8 workflow prompts for institutional equity research commentary, cross-bank briefings, live market flash/calendars, U.S. Congress trades, SPX options stress & Fed indicators, and saved favorites.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/lijiumixin/unhidea-research-mcp?style=social)
+
 ### ✨ Contribute to the Directory  
 
 Have a framework, platform, or tool that you think belongs here? Feel free to open a pull request or share your recommendations.
