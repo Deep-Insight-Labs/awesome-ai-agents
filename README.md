@@ -227,6 +227,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
 
+- **[Praxi-Bot](https://github.com/emreocell/Praxi-Bot)**  
+  Local-first, open-source AI agent platform built with Rust and Tauri. You create bots, give each one a model and a permission level, and chat with them from a Windows desktop app, the `bot` CLI or Telegram; bots can work with files, the shell, a browser and desktop apps, and a local daemon checks each action against your permissions. Works with cloud APIs or local models (Ollama, LM Studio), supports MCP servers, and has no account or telemetry by design.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social)
+
 <a id="emerging-ideas"></a>
 ## 🌱 Emerging Ideas
 
