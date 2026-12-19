@@ -227,6 +227,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
 
+- **[traxy](https://traxy.ai)**  
+  AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via its remote MCP server (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP + OAuth), and automate LinkedIn and email outbound with optional user approval.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/traxy-ai/traxy-plugin?style=social)
+
 <a id="emerging-ideas"></a>
 ## 🌱 Emerging Ideas
 
