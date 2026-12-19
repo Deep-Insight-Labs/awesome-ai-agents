@@ -169,6 +169,9 @@ This section will include tools and resources to monitor, debug, and analyze AI 
   A platform designed to monitor multi-agent systems, providing insights into performance bottlenecks and collaboration quality, thereby enhancing efficiency and reliability.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/AgentOps-AI/agentops?style=social)
 
+- **[Agnost AI](https://agnost.ai/)**  
+  Monitoring and evals for AI agents in production: judges every conversation from OpenTelemetry traces with LLM judges, turns failures into eval datasets, and runs the evals as a CI check on pull requests.
+
 - **[ax](https://github.com/Necmttn/ax)**  
   Local-first evidence graph for coding agents, indexing transcripts from Claude Code, Codex, Cursor, OpenCode, and Pi with read-only MCP queries for sessions, tool calls, skills, and cost analytics.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Necmttn/ax?style=social)
