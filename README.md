@@ -211,6 +211,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source desktop platform for running autonomous AI coding teams across Claude, Codex, and OpenCode. Users give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals across 200+ models and 75+ LLM providers.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social)
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)**  
+  MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social)
+
 - **[Atomic Agent (AtomicBot)](https://github.com/AtomicBot-ai/atomic-agent)**  
   A local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required. Ships 56 built-in tools (browser, filesystem, git, memory, vision), MCP support, and a five-layer local memory system across macOS, Linux, and Windows. Currently a developer preview, so APIs and commands are still moving.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent?style=social)
