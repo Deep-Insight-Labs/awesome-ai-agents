@@ -227,6 +227,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
 
+- **[Leadsets](https://github.com/leadsets/leadsets-mcp)**  
+  Remote MCP server and REST API that give AI agents B2B people and company data: search people and companies, enrich records, verify work emails, and scrape public company and careers pages. Free plan with 1,000 free enrichments plus 100 free search records, no card; paid plans from $29/mo.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/leadsets/leadsets-mcp?style=social)
+
 <a id="emerging-ideas"></a>
 ## 🌱 Emerging Ideas
 
