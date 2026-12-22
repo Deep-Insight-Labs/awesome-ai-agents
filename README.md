@@ -227,6 +227,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
 
+- **[Switchboard](https://github.com/useswitchboard/switchboard)**  
+  Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/useswitchboard/switchboard?style=social)
+
 <a id="emerging-ideas"></a>
 ## 🌱 Emerging Ideas
 
