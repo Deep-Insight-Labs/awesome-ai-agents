@@ -193,6 +193,10 @@ This section will include tools and resources to monitor, debug, and analyze AI 
   Open-source observability, tracing, and evaluation platform for LLM applications and agent workflows.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/comet-ml/opik?style=social)
 
+- **[Trodden](https://github.com/pzzaworks/trodden)**  
+  Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/pzzaworks/trodden?style=social)
+
 <a id="testing-and-qa"></a>
 ## ✅ Testing and QA
 
