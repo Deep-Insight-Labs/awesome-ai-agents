@@ -160,6 +160,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   Upsonic is a reliable agent framework supporting MCP, offering trusted agent workflows with verification layers.
   ![GitHub Repo stars](https://img.shields.io/github/stars/upsonic/upsonic?style=social)
 
+- **[Thoth](https://github.com/SeeleAI/Thoth)**  
+  Coordinates research agents with persistent runs, work item locks and a dashboard for reviewing evidence.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/SeeleAI/Thoth?style=social)
+
 <a id="observability-and-tracing"></a>
 ## 🔍 Observability and Tracing
 
