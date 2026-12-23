@@ -223,6 +223,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Ready-to-run AI agent team workspace whose agents keep persistent memory across sessions, collaborate across roles (PM, developer, deployment, research), and use MCP-style tools from day one.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/NetMindAI-Open/NarraNexus?style=social)
 
+- **[Mooncatcher Wire MCP](https://www.mooncatcherwire.com/agents/)**  
+  Free MCP server that lets AI agents read live crypto news ranked by market impact, with search, topic pages and a daily AI digest, with no API key required ([source](https://github.com/TEA-Core/mooncatcherwire-mcp)).  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/TEA-Core/mooncatcherwire-mcp?style=social)
+
 - **[Orkas](https://github.com/Orkas-AI/Orkas)**  
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
