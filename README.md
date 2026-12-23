@@ -227,6 +227,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
 
+- **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)**  
+  Cross-Agent shared cloud memory layer (MCP server and CLI) for Claude Code, Codex, Cursor and other AI Agents.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/DomiAi2026/memory-cloud?style=social)
+
 <a id="emerging-ideas"></a>
 ## 🌱 Emerging Ideas
 
