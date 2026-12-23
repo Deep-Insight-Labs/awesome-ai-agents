@@ -227,6 +227,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
 
+- **[kwant](https://github.com/alexsergivan/kwant)**  
+  Open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary with SQLite and a web UI; bots share chats, hand work to each other with @mentions, run scheduled routines, and ask before risky steps. Works with Claude, Codex or Grok CLI logins, API keys, local Ollama or any OpenAI-compatible server.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/alexsergivan/kwant?style=social)
+
 <a id="emerging-ideas"></a>
 ## 🌱 Emerging Ideas
 
