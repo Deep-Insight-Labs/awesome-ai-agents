@@ -203,7 +203,7 @@ This section covers tools that let agents and teams exercise applications and va
   ![GitHub Repo stars](https://img.shields.io/github/stars/vostride/agent-qa?style=social)
 
 - **[Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp)**  
-  MIT-licensed offline stdio MCP server, CLI (\`sophon-pdf-audit\`), GitHub Action, and \`pre-commit\` hook that deterministically audits PDFs for failed redactions, metadata leaks, and incremental-save history before documents enter agent or RAG pipelines, alongside searchable voice-agent benchmark metadata.  
+  MIT-licensed offline stdio MCP server, CLI (`sophon-pdf-audit`), GitHub Action, and `pre-commit` hook that deterministically audits PDFs for failed redactions, metadata leaks, and incremental-save history before documents enter agent or RAG pipelines, alongside searchable voice-agent benchmark metadata.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/Sophon-LLC/sophon-mcp?style=social)
 
 <a id="platforms"></a>
