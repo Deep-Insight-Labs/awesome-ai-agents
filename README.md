@@ -215,6 +215,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   A local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required. Ships 56 built-in tools (browser, filesystem, git, memory, vision), MCP support, and a five-layer local memory system across macOS, Linux, and Windows. Currently a developer preview, so APIs and commands are still moving.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent?style=social)
 
+- **[Autotouch AI](https://www.autotouch.ai/)**  
+  AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, parallel dialer) with human-in-the-loop approval before outreach goes out, 2-way Attio and HubSpot sync, and Connected Apps MCP.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/Autotouch-AI/autotouch-mcp?style=social)
+
 - **[Hivekeep](https://github.com/MarlBurroW/hivekeep)**  
   A self-hosted, MIT-licensed platform to run a team of specialized AI agents with persistent memory and a web UI; agents collaborate and build their own tools, mini-apps and plugins, reachable over Telegram, Slack, Discord and Matrix, shipped as a single container (Bun + SQLite).  
   ![GitHub Repo stars](https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social)
