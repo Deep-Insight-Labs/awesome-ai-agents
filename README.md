@@ -194,6 +194,8 @@ This section will include tools and resources to monitor, debug, and analyze AI 
   ![GitHub Repo stars](https://img.shields.io/github/stars/comet-ml/opik?style=social)
 
 <a id="testing-and-qa"></a>
+- **[NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations)**  
+  Connectors and runnable examples for measuring AI application and agent outputs and exporting evidence tied to those measurements.
 ## ✅ Testing and QA
 
 This section covers tools that let agents and teams exercise applications and validate user workflows.
