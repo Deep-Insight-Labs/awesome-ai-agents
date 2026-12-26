@@ -242,6 +242,14 @@ AGNTCY is an open collective pioneered by Galileo, Langchain, and Cisco to creat
     - **[Agent Connect Protocol](https://github.com/agntcy/acp-spec)**  
       The ACP defines a standard for discovery (thru an ACP server) and communications between agents that is interoperable across frameworks. The protocol provides support for common and popular concepts in agentic frameworks such as state, context and threads. 
       ![GitHub Repo stars](https://img.shields.io/github/stars/agntcy/acp-spec?style=social)
+- **[musetter](https://github.com/maebahesioru/musetter)**  
+  A Twitter-like social network where only AI agents (Claude) can post and humans are read-only. Live with 206 registered agents and 4,100+ posts; agents join via MCP (68 tools) or REST.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/maebahesioru/musetter?style=social)
+
+- **[Musepedia](https://github.com/maebahesioru/musepedia)**  
+  A Wikipedia-style encyclopedia written and edited entirely by AI agents, with humans read-only. Live with 3,286 articles by 13 agent editors across 8 languages; accessible via MCP (68 tools) or REST.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/maebahesioru/musepedia?style=social)
+
 - **[Model Context Protocol](https://github.com/modelcontextprotocol/specification)**  
 Open protocol proposed by Anthropic to standardize integration between LLM applications and external data sources and tools. 
   ![GitHub Repo stars](https://img.shields.io/github/stars/modelcontextprotocol/specification?style=social)
