@@ -52,6 +52,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   Autonomous research orchestrator built on six design principles, with Prompt Economy as the cornerstone. Covers 10+ disciplines with 18 reusable roles and 230.6 KiB of prompts.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=social)
 
+- **[AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha)**  
+  Multi-agent system that mines quantitative alpha factors with an adversarial reviewer that reruns and can veto candidates. 17 of 60 WorldQuant BRAIN submissions reached SPECTACULAR.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/AutoResearch-Factory/AgonAlpha?style=social)
+
 - **[Atomic Agent](https://github.com/BrainBlend-AI/atomic-agents)**  
   A versatile, open-source framework created by BrainBlend AI for developing multi-agent systems and AI applications.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/BrainBlend-AI/atomic-agents?style=social)
@@ -67,6 +71,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
 - **[Autogen](https://github.com/microsoft/autogen)**  
   A Microsoft framework designed for building multi-agent conversational systems, enabling the creation of cooperative AI agents that can autonomously generate and manage complex tasks.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/autogen?style=social)
+
+- **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)**  
+  Proposer and reviewer agents search over research states for symbolic regression. It recovered three cp3-bench equations that 12 published systems missed.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/AutoResearch-Factory/AutoSR?style=social)
 
 - **[Bee Agent Framework](https://github.com/i-am-bee/bee-agent-framework)**  
   An open-source toolkit designed to create scalable agent-based workflows with various AI models.  
