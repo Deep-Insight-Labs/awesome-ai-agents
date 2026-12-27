@@ -228,6 +228,8 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social)
 
 <a id="emerging-ideas"></a>
+- **[Alook](https://alook.ai/)**  
+  Open-source (Apache-2.0) local-first multiplayer team chat where humans and local AI coding agents (Claude Code, Codex, OpenCode, Cursor) collaborate in shared channels with zero seat fees and zero token markup ([GitHub](https://github.com/alookai/alook)).
 ## 🌱 Emerging Ideas
 
 - **[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)**  
