@@ -16,6 +16,7 @@ By [Deep Insight Labs](https://www.deepinsightlabs.ai)
 5. [Emerging Ideas](#emerging-ideas)
 
 <a id="frameworks"></a>
+- [IPtorch](https://iptorch.com) - Pay-per-run US and EP mechanical patent prior-art search and claim charts, with a free MCP connector.
 ## 🛠 Frameworks
 
 Frameworks provide the foundational tools for developing, orchestrating, and managing AI agents. These tools handle state management, abstractions for business logic, and other critical functionalities.
