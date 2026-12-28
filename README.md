@@ -160,6 +160,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   Upsonic is a reliable agent framework supporting MCP, offering trusted agent workflows with verification layers.
   ![GitHub Repo stars](https://img.shields.io/github/stars/upsonic/upsonic?style=social)
 
+- **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)**  
+  Early-stage statically typed agent language and Rust VM (BSL 1.1 source-available, converts to Apache 2.0 after 4 years) enforcing tool capabilities, nested budgets, sealed secrets, and append-only JSONL journaling at compile and run time.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/ZerologCH/zal?style=social)
+
 <a id="observability-and-tracing"></a>
 ## 🔍 Observability and Tracing
 
