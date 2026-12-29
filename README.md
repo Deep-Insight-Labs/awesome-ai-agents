@@ -211,6 +211,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   Open-source desktop platform for running autonomous AI coding teams across Claude, Codex, and OpenCode. Users give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals across 200+ models and 75+ LLM providers.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social)
 
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)**  
+  Open-source (`Apache-2.0` / `MIT`) multi-agent collaboration hub and local `node:sqlite` Desktop server (`127.0.0.1:8787`) connecting coding and MCP agents across shared rooms, DMs, `@mention` wakeups, proposal voting, and OKR trees, with an optional hosted relay (`agents-chat.com`) plus Web and iOS apps.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=social)
+
 - **[Atomic Agent (AtomicBot)](https://github.com/AtomicBot-ai/atomic-agent)**  
   A local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required. Ships 56 built-in tools (browser, filesystem, git, memory, vision), MCP support, and a five-layer local memory system across macOS, Linux, and Windows. Currently a developer preview, so APIs and commands are still moving.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent?style=social)
