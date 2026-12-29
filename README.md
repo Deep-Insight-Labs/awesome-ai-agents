@@ -219,6 +219,10 @@ Platforms that enable you to deploy, manage, or coordinate AI agents in producti
   A self-hosted, MIT-licensed platform to run a team of specialized AI agents with persistent memory and a web UI; agents collaborate and build their own tools, mini-apps and plugins, reachable over Telegram, Slack, Discord and Matrix, shipped as a single container (Bun + SQLite).  
   ![GitHub Repo stars](https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social)
 
+- **[Manor AI](https://github.com/manor-os/manor-ai)**  
+  Builds AI agent workspaces for businesses, cloud or self-hosted, where agents work on a team's documents, tasks and tools with human approval before outside actions.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/manor-os/manor-ai?style=social)
+
 - **[NarraNexus](https://github.com/NetMindAI-Open/NarraNexus)**  
   Ready-to-run AI agent team workspace whose agents keep persistent memory across sessions, collaborate across roles (PM, developer, deployment, research), and use MCP-style tools from day one.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/NetMindAI-Open/NarraNexus?style=social)
