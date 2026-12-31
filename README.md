@@ -206,7 +206,8 @@ This section covers tools that let agents and teams exercise applications and va
 ## 🚀 Platforms
 
 Platforms that enable you to deploy, manage, or coordinate AI agents in production environments.
-
+- **[FeedLog](https://feedlog.ai/)**
+  Open-source AI customer support platform that answers questions in-app, hands off unresolved conversations to a shared inbox, and captures feature requests from support chats.
 - **[Agent Teams](https://github.com/777genius/agent-teams-ai)**  
   Open-source desktop platform for running autonomous AI coding teams across Claude, Codex, and OpenCode. Users give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals across 200+ models and 75+ LLM providers.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social)
