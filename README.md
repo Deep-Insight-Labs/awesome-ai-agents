@@ -207,6 +207,10 @@ This section covers tools that let agents and teams exercise applications and va
 
 Platforms that enable you to deploy, manage, or coordinate AI agents in production environments.
 
+- **[9RouterX](https://github.com/yanstd888/9routerx)**  
+  MIT-licensed self-hosted LLM gateway in a single Go binary with an embedded dashboard and SQLite storage. Exposes OpenAI- and Anthropic-compatible endpoints with automatic multi-provider failover and per-key daily USD budgets for Claude Code, Cursor, Cline, and Codex.  
+  ![GitHub Repo stars](https://img.shields.io/github/stars/yanstd888/9routerx?style=social)
+
 - **[Agent Teams](https://github.com/777genius/agent-teams-ai)**  
   Open-source desktop platform for running autonomous AI coding teams across Claude, Codex, and OpenCode. Users give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals across 200+ models and 75+ LLM providers.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social)
