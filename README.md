@@ -152,6 +152,10 @@ Frameworks provide the foundational tools for developing, orchestrating, and man
   An open-source framework enabling developers to build, manage, and run autonomous AI agents efficiently, supporting concurrent agent operations and tool integration.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/TransformerOptimus/SuperAGI?style=social)
 
+- **[superblood](https://github.com/yanstd888/superblood)**
+  Pre-alpha coding-agent harness in Blood with quota-aware 429 fallback, Telegram supervision, scope-lock, and secret redaction for self-hosted/VPS use.
+  ![GitHub Repo stars](https://img.shields.io/github/stars/yanstd888/superblood?style=social)
+
 - **[Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)**  
   A framework-agnostic, local-first memory lifecycle framework for AI agents, with Rust CLI, SQLite/FTS recall, audit, consolidation, forgetting, and terminal UI support.  
   ![GitHub Repo stars](https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social)
